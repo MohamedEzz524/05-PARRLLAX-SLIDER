@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 100%;
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+        background-color: #040404;
+        font-family: "Pacifico", cursive;
+        overflow: hidden;
+      }
+
+      .container {
+        display: flex;
+        align-items: center;
+        height: 100%;
+      }
+      .track {
+        display: flex;
+        gap: 1rem;
+        position: absolute;
+        width: fit-content;
+        top: 50%;
+        left: 50%;
+        transform: translate(0, -50%);
+        padding: 0 1rem;
+      }
+      img {
+        width: 45vmin;
+        height: 56vmin;
+        position: relative;
+        flex-shrink: 0;
+        object-fit: cover;
+        object-position: 100% 50%;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="track" data-mouse-down-at="0" data-prev-percentage="0">
+        <img src="images/para1.jpg" alt="" draggable="false" />
+        <img src="images/para2.jpg" alt="" draggable="false" />
+        <img src="images/para3.jpg" alt="" draggable="false" />
+        <img src="images/para4.jpg" alt="" draggable="false" />
+        <img src="images/para5.jpg" alt="" draggable="false" />
+        <img src="images/para6.jpg" alt="" draggable="false" />
+        <img src="images/para7.jpg" alt="" draggable="false" />
+        <img src="images/para8.jpg" alt="" draggable="false" />
+        <img src="images/para9.jpg" alt="" draggable="false" />
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
